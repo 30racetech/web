@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jetting · 30 RaceTech</title>
+  <meta name="description" content="Jetting mobile app for 2-stroke MX bikes: your mobile listens to the exhaust, tells you rich or lean for each carb circuit, and corrects your jets for today's weather.">
+  <meta name="theme-color" content="#1b1e24">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../"><img src="../assets/img/logo.svg" alt=""><span class="wordmark">30 <span>RACETECH</span></span></a>
+      <nav class="nav">
+        <a href="../engine/">Engine</a>
+        <a href="../suspension/">Suspension</a>
+        <a href="../tracker/">Tracker</a>
+        <a href="./" class="active">Jetting</a>
+      </nav>
+      <details class="header-cta app-menu">
+        <summary class="btn small primary">Open in browser <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary>
+        <div class="menu">
+          <a href="../apps/engine/"><i style="background:var(--rear)"></i>Engine simulator</a>
+          <a href="../apps/suspension/"><i style="background:var(--front)"></i>Suspension simulator</a>
+        </div>
+      </details>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid solo">
+        <div>
+          <div><span class="pill soon"><b>SOON</b> Mobile app, not released yet</span></div>
+          <span class="eyebrow warn">Jetting</span>
+          <h1>Listen to your <span class="red">jetting.</span></h1>
+          <p class="lead">Hold your mobile near the exhaust and it listens to the engine. It tells you whether each carb circuit is rich or lean, which jet or clip to change, and how far to change it for today's weather.</p>
+          <div class="btn-row">
+            <a class="btn primary" href="#tests">The four tests <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7.5 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+            <a class="btn" href="#weather">Weather</a>
+          </div>
+          <div class="hero-meta" style="justify-content:flex-start"><span><i></i>No extra hardware</span><span><i></i>25 bikes with stock jetting</span><span><i></i>Keihin, Mikuni, Dell'Orto</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap split">
+        <div>
+          <span class="eyebrow warn">Throttle map</span>
+          <h2>One circuit at a time.</h2>
+          <p>A carb has a different circuit for each part of the throttle. Each test listens to the range one circuit controls, so the advice names the part to change: the pilot jet, the air screw, the needle clip or the main jet.</p>
+          <p class="mute">The report shows every result on this map, blue for rich and orange for lean, with your current setup next to stock.</p>
+        </div>
+        <div class="panel-art">
+          <div class="panel-head"><span class="label">Jetting map</span><span class="mute"><span class="c-front">rich</span> · <span class="c-rear">lean</span></span></div>
+          <svg viewBox="0 0 560 300" role="img" aria-label="Throttle map: pilot jet and air screw from closed to 1/8, slide cutaway 1/8 to 1/4, needle clip 1/4 to 3/4, main jet 3/4 to full; example results: idle good, blip slightly rich, part throttle lean, full throttle good">
+            <g font-family="Inter, system-ui, sans-serif">
+              <g stroke="#262a32" stroke-width="1">
+                <line x1="150" y1="24" x2="150" y2="252"/><line x1="245" y1="24" x2="245" y2="252"/><line x1="340" y1="24" x2="340" y2="252"/><line x1="435" y1="24" x2="435" y2="252"/><line x1="530" y1="24" x2="530" y2="252"/>
+              </g>
+              <g font-size="12" fill="#8a909c" text-anchor="middle">
+                <text x="150" y="274">closed</text><text x="245" y="274">1/4</text><text x="340" y="274">1/2</text><text x="435" y="274">3/4</text><text x="530" y="274">full</text>
+              </g>
+              <g font-size="13" font-weight="700" fill="#d8dce3">
+                <text x="16" y="56">Idle</text><text x="16" y="112">Blip</text><text x="16" y="168">Part throttle</text><text x="16" y="224">Full throttle</text>
+              </g>
+              <g font-size="11" fill="#8a909c">
+                <text x="16" y="72">pilot · air screw</text><text x="16" y="128">cutaway · needle</text><text x="16" y="184">needle clip</text><text x="16" y="240">main jet</text>
+              </g>
+              <rect x="150" y="40" width="57" height="30" rx="6" fill="#5adc78" fill-opacity="0.22" stroke="#5adc78" stroke-width="1.5"/>
+              <rect x="169" y="96" width="114" height="30" rx="6" fill="#3da5ff" fill-opacity="0.22" stroke="#3da5ff" stroke-width="1.5"/>
+              <rect x="245" y="152" width="190" height="30" rx="6" fill="#ff8a1f" fill-opacity="0.22" stroke="#ff8a1f" stroke-width="1.5"/>
+              <rect x="416" y="208" width="114" height="30" rx="6" fill="#5adc78" fill-opacity="0.22" stroke="#5adc78" stroke-width="1.5"/>
+              <g font-size="12" font-weight="700" text-anchor="middle">
+                <text x="178" y="60" fill="#5adc78">good</text><text x="226" y="116" fill="#3da5ff">a bit rich</text><text x="340" y="172" fill="#ff8a1f">lean: clip up</text><text x="473" y="228" fill="#5adc78">good</text>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="tests">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow warn">The four tests</span>
+          <h2>Warm engine, mobile near the exhaust.</h2>
+          <p>Each test walks you through it on screen, counts down, records 10 to 16 seconds and gives a verdict with how sure it is. Three tests are done on the stand, the last one riding.</p>
+        </div>
+        <div class="cards2">
+          <div class="card warn"><span class="label">1 · Idle · closed to 1/8</span><h3>Pilot jet and air screw</h3><p>Hands off the throttle. Rich: the engine misses and 4-strokes, a lazy, uneven beat. Lean: the idle hunts up and down or tries to die. Get this right first: the other circuits build on it.</p></div>
+          <div class="card warn"><span class="label">2 · Throttle blip · 1/8 to 1/4</span><h3>Pilot, slide cutaway, needle low end</h3><p>Snap the throttle three times when the screen says BLIP. Rich: the revs rise slowly with a burble. Lean: the revs dip before they pick up, or hang high. Clean: a sharp rise and a quick return to idle.</p></div>
+          <div class="card warn"><span class="label">3 · Part throttle · 1/4 to 3/4</span><h3>Needle clip position</h3><p>Hold a steady mid rpm for 10 seconds. Rich: it misfires and 4-strokes. Lean: the rpm surges although your hand is still. This is the range you ride most of a lap in.</p></div>
+          <div class="card warn"><span class="label">4 · Full-throttle pull · 3/4 to full</span><h3>Main jet</h3><p>Phone in a zipped pocket, pulls in 3rd gear on a closed track. Rich: it keeps 4-stroking and goes flat at the top. Lean: it revs out harsh, with pinging. The main jet only works under load, so this one is ridden.</p></div>
+        </div>
+        <p class="note" style="margin-top:28px">Lean at full throttle can seize the engine. If the full-throttle test says lean, go up a main jet size before you ride hard again.</p>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow warn">How it listens</span>
+          <h2>The exhaust tells the story.</h2>
+          <p>A 2-stroke fires once per turn, so the exhaust note gives the rpm. The app works on the sound itself, on the mobile, with no internet.</p>
+        </div>
+        <div class="features">
+          <div class="feature"><h3>RPM</h3><p>The exhaust is filtered and auto-correlated to find the firing rhythm, searched only in the rpm range of your engine size, so it doesn't read half or double.</p></div>
+          <div class="feature"><h3>Misfires</h3><p>The sound is cut into windows one turn long. A window much quieter than the strong ones is a turn without combustion.</p></div>
+          <div class="feature"><h3>4-stroking</h3><p>A rhythm stronger every second turn than every turn: the classic rich burble.</p></div>
+          <div class="feature"><h3>Hunting</h3><p>The rpm swinging up and down over 0.3 to 2 seconds while the throttle is still: a lean surge.</p></div>
+          <div class="feature"><h3>Ping</h3><p>High-pitched energy at the top of the rev range against the exhaust body: a sign of lean running at full throttle.</p></div>
+          <div class="feature"><h3>Checks</h3><p>It warns when the engine is too loud for the microphone, too quiet or not steady enough, instead of guessing.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="weather">
+      <div class="wrap split">
+        <div>
+          <span class="eyebrow warn">Weather</span>
+          <h2>Jet for today's air.</h2>
+          <p>Thinner air (hot, high or humid) makes the engine run richer; denser air makes it leaner. Save the conditions your bike runs well in as a baseline. On race day the app takes the local temperature, pressure and humidity, compares the air density and names the new jets.</p>
+          <ul class="checks" style="--c: var(--warn)">
+            <li>within 2 % of the baseline: no change</li>
+            <li>main and pilot jets scaled to the nearest size you can buy</li>
+            <li>from 3 %: the air screw, half a turn</li>
+            <li>from 6 %: the needle clip as well</li>
+          </ul>
+          <p class="mute">Density altitude is shown too. On fuel-injected bikes the ECU corrects for the weather by itself.</p>
+        </div>
+        <div class="card" style="padding:28px">
+          <span class="label">Example · today vs baseline</span>
+          <table class="data" style="margin-top:6px">
+            <tbody>
+              <tr><td>Baseline</td><td>15 °C, 1013 hPa, 50 %</td></tr>
+              <tr><td>Today</td><td>30 °C, 1000 hPa, 70 %</td></tr>
+              <tr><td>Air</td><td class="c-front">6.9 % thinner: runs richer</td></tr>
+              <tr><td>Main jet</td><td>172 → 165</td></tr>
+              <tr><td>Pilot jet</td><td>42 → 40</td></tr>
+              <tr><td>Needle</td><td>clip one groove leaner</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow warn">Your carb</span>
+          <h2>Starts from your bike's stock jetting.</h2>
+          <p>Pick your bike and the app fills in the factory main, pilot, needle, clip and air screw from published jetting charts. Change them to what is in your carb now. Advice always names a jet size you can buy for your carb.</p>
+        </div>
+        <div class="cards3">
+          <div class="card"><span class="label">Bikes</span><p>25 bikes from Honda, Kawasaki, KTM, Husqvarna, GasGas, Suzuki and Yamaha, from 50 cc minis to 300 cc. Minis idle and rev higher, and the tests know it.</p></div>
+          <div class="card"><span class="label">Carbs</span><p>Keihin PWK, Mikuni TM/TMX and Dell'Orto PHBG, with their own jet size steps. Throttle-body injection bikes get fuel-map advice instead.</p></div>
+          <div class="card"><span class="label">Plug chop</span><p>Sound tells you a lot, but check the plug before racing: tan to light brown is right, black and wet is rich, white or grey with specks is lean.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="cta">
+          <div><h2>The jetting app is on its way.</h2><p>Not released yet. Meanwhile, see what the jets do in the engine simulator.</p></div>
+          <div class="btn-row"><a class="btn primary" href="../engine/">Engine simulator</a><a class="btn" href="../tracker/">Tracker</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div><a class="logo" href="../"><img src="../assets/img/logo.svg" alt=""><span class="wordmark">30 <span>RACETECH</span></span></a><p>Free simulators and tools for 2-stroke MX bikes. Teaching and setup tools, not dyno sheets.</p></div>
+        <div><h4>Simulators</h4><ul><li><a href="../engine/">Engine simulator</a></li><li><a href="../suspension/">Suspension simulator</a></li></ul></div>
+        <div><h4>Tools</h4><ul><li><a href="../tracker/">Tracker</a></li><li><a href="./">Jetting</a></li></ul></div>
+        <div><h4>Open in browser</h4><ul><li><a href="../apps/engine/">Engine app</a></li><li><a href="../apps/suspension/">Suspension app</a></li></ul></div>
+      </div>
+      <div class="foot-bottom"><span>© <span data-year></span> 30 RaceTech</span><span>Check every change on the bike.</span></div>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

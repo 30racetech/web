@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suspension simulator · 30 RaceTech</title>
+  <meta name="description" content="MX suspension simulator: watch the oil inside the fork and shock, set springs, sag, clickers and shim stacks, and ride six track sections.">
+  <meta name="theme-color" content="#1b1e24">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../"><img src="../assets/img/logo.svg" alt=""><span class="wordmark">30 <span>RACETECH</span></span></a>
+      <nav class="nav">
+        <a href="../engine/">Engine</a>
+        <a href="./" class="active">Suspension</a>
+        <a href="../tracker/">Tracker</a>
+        <a href="../jetting/">Jetting</a>
+      </nav>
+      <details class="header-cta app-menu">
+        <summary class="btn small primary">Open in browser <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary>
+        <div class="menu">
+          <a href="../apps/engine/"><i style="background:var(--rear)"></i>Engine simulator</a>
+          <a href="../apps/suspension/"><i style="background:var(--front)"></i>Suspension simulator</a>
+        </div>
+      </details>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid solo">
+        <div>
+          <span class="eyebrow front">Suspension simulator</span>
+          <h1>Where the oil <span class="red">really goes.</span></h1>
+          <p class="lead">Your bike rides a section of track: braking bumps, whoops, a cased jump. The run is replayed in slow motion with the fork and the shock cut open, so you can see which valve is damping, which is shut and holding pressure, and how much travel is left.</p>
+          <div class="btn-row">
+            <a class="btn primary" href="../apps/suspension/">Open in browser <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7.5 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+            <a class="btn" href="#inside">What you see</a>
+          </div>
+          <div class="hero-meta" style="justify-content:flex-start"><span><i></i>Springs &amp; sag</span><span><i></i>Clickers &amp; shim stacks</span><span><i></i>6 track sections</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap">
+        <div class="window"><div class="window-bar"><i></i><i></i><i></i><span>30 RaceTech Suspension</span></div><img src="../assets/img/suspension-full.jpg" alt="The full suspension simulator window: settings, shock and fork cutaway, travel, damping and spring charts" loading="lazy"></div>
+        <figcaption>KTM 250 SX on a flat landing, 0.36 s into the run: the fork is compressing at almost 4 m/s with its base-valve shim stack open.</figcaption>
+      </div>
+    </section>
+
+    <section id="inside">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <span class="eyebrow front">What you see</span>
+            <h2>Every valve, in colour.</h2>
+            <p>Every part that lets oil through or stops it is marked, with a numbered list beside the damper saying what it is doing right now.</p>
+            <ul class="legend">
+              <li><span class="dot free"></span>Free flow: check valve open</li>
+              <li><span class="dot damp"></span>Damping: oil squeezed through</li>
+              <li><span class="dot closed"></span>Closed: holding pressure</li>
+              <li><span class="dot idle"></span>Idle</li>
+            </ul>
+            <p class="mute" style="margin-top:20px">Compression flow is orange, rebound flow is blue. At low speed the oil goes through the clicker bleed; at high speed the shim stacks bend open. The chamber under pressure is tinted red.</p>
+          </div>
+          <figure class="figure"><img src="../assets/img/suspension-view.jpg" alt="Shock and fork cutaway with numbered valves and their states" loading="lazy"></figure>
+        </div>
+        <div class="cards2" style="margin-top:56px">
+          <div class="card front"><span class="label">Fork</span><p>The inner tube slides up, the rod pushes the piston up the cartridge, and the air above the oil is squeezed. The AER fork shows its positive and negative air chambers. In the damping leg: the compression bleed, base-valve stack, refill check, mid-valve check, rebound stack and bleed, and the hydraulic stop.</p></div>
+          <div class="card rear"><span class="label">Shock</span><p>The piston moves up the body and the shaft's volume of oil goes through the compression adjuster into the reservoir, where the floating piston compresses the nitrogen. Also shown: the piston stacks, rebound needle, low- and high-speed compression, refill check, bottoming cup and bump rubber.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap">
+        <div class="split flip">
+          <div>
+            <span class="eyebrow front">Travel</span>
+            <h2>Know how much is left.</h2>
+            <p>The travel graph shows the whole run; click or drag it to move the replay to that moment. Above each damper, a gauge shows the same number with the millimetres left. The tick marks race sag, the amber zone is the end-of-travel control, and red means bottomed.</p>
+          </div>
+          <figure class="figure"><img src="../assets/img/suspension-travel.jpg" alt="Travel chart for front and rear through a flat landing" loading="lazy"></figure>
+        </div>
+        <div class="split">
+          <div>
+            <span class="eyebrow front">Shim stacks</span>
+            <h2>Revalve on screen first.</h2>
+            <p>Edit the four valves: fork compression and rebound, shock compression and rebound. Each stack is a list of shims, face shim first, with diameter, thickness and count. Add a crossover for a two-stage stack, make it stiffer or softer, or go back to stock.</p>
+            <p class="mute">The stack is drawn to scale with its damping curve against the stock one. A face shim smaller than the port seat leaks, and the editor shows it. Stock stacks are typical layouts: what matters is the change against stock.</p>
+          </div>
+          <figure class="figure"><img src="../assets/img/suspension-shims.jpg" alt="Shim stack editor with table of shims, stack drawing and damping curve" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow front">Six sections</span>
+          <h2>Ride the bits that matter.</h2>
+          <p>The SIZE slider scales obstacle heights and the jump drop. On the minis the sections shrink with their travel.</p>
+        </div>
+        <div class="cards3 track-cards">
+          <div class="card"><svg data-live data-track="braking" viewBox="0 0 300 54"></svg><h3>Braking bumps</h3><p>8 bumps, 80 mm high, 1.5 m apart, braking from 50 km/h.</p></div>
+          <div class="card"><svg data-live data-track="whoops" viewBox="0 0 300 54"></svg><h3>Whoops</h3><p>7 whoops, 25 cm high, 3.5 m apart.</p></div>
+          <div class="card"><svg data-live data-track="flat" viewBox="0 0 300 54"></svg><h3>Jump: flat landing</h3><p>A 1.2 m drop to flat ground, rear wheel first: a cased or overshot jump.</p></div>
+          <div class="card"><svg data-live data-track="down" viewBox="0 0 300 54"></svg><h3>Jump: downslope + G-out</h3><p>A 2.5 m drop onto a 20° landing, then the bottom of the slope.</p></div>
+          <div class="card"><svg data-live data-track="edge" viewBox="0 0 300 54"></svg><h3>Square edge</h3><p>An 80 mm ledge: a rock, a root or a concrete edge.</p></div>
+          <div class="card"><svg data-live data-track="chop" viewBox="0 0 300 54"></svg><h3>Acceleration chop</h3><p>24 small square bumps, on the gas out of a turn.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow front">Numbers and advice</span>
+          <h2>What to change, in plain words.</h2>
+        </div>
+        <div class="features">
+          <div class="feature"><h3>Sag</h3><p>Race sag and free sag. <em>Set sag</em> sets the shock preload; <em>Set for rider</em> sets the fork air pressure or spring rate. If free sag is wrong, it suggests a new spring rate.</p></div>
+          <div class="feature"><h3>Bottoming &amp; packing</h3><p>Travel used at each end, hard bottoming onto the stops, and packing: whether the suspension sits lower with every bump.</p></div>
+          <div class="feature"><h3>Comfort &amp; grip</h3><p>Peak hit and roughness in g, and how much of the section each tyre stays pressed into the ground.</p></div>
+          <div class="feature"><h3>Score</h3><p>One number, lower is better, to compare a change against your baseline.</p></div>
+          <div class="feature"><h3>Clicker check</h3><p>It re-runs the section with every clicker moved 3 clicks both ways and names the best one, if any is better.</p></div>
+          <div class="feature"><h3>Controls</h3><p><kbd>Space</kbd> play or pause, <kbd>←</kbd> <kbd>→</kbd> step 10 ms. Click or drag the travel chart to scrub through the run.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap split">
+        <div>
+          <span class="eyebrow front">The model</span>
+          <h2>Five moving parts, 4000 steps a second.</h2>
+        </div>
+        <div>
+          <p>A side view of the bike: the chassis (up and down, and pitch), both wheels and a rider standing on springy legs. It covers the air or steel-spring fork at a 27° rake, a progressive linkage or PDS shock, low-speed bleeds and high-speed shim stacks, tyres that can leave the ground or hit the rim, and the pitch from braking and acceleration.</p>
+          <p class="note" style="margin-top:0">This is a setup and teaching tool, not a measured model of any one bike. Travel and some springs are checked against published specs; the rest is typical for the class. Use it to see what a change does and in which direction, then check it on the bike.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="cta">
+          <div><h2>Set your sag. Then ride the whoops.</h2><p>Runs in a desktop browser, about 20 MB on first load.</p></div>
+          <div class="btn-row"><a class="btn primary" href="../apps/suspension/">Open the suspension simulator</a><a class="btn" href="../engine/">Engine simulator</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div><a class="logo" href="../"><img src="../assets/img/logo.svg" alt=""><span class="wordmark">30 <span>RACETECH</span></span></a><p>Free simulators and tools for 2-stroke MX bikes. Teaching and setup tools, not dyno sheets.</p></div>
+        <div><h4>Simulators</h4><ul><li><a href="../engine/">Engine simulator</a></li><li><a href="./">Suspension simulator</a></li></ul></div>
+        <div><h4>Tools</h4><ul><li><a href="../tracker/">Tracker</a></li><li><a href="../jetting/">Jetting</a></li></ul></div>
+        <div><h4>Open in browser</h4><ul><li><a href="../apps/engine/">Engine app</a></li><li><a href="../apps/suspension/">Suspension app</a></li></ul></div>
+      </div>
+      <div class="foot-bottom"><span>© <span data-year></span> 30 RaceTech</span><span>Check every change on the bike.</span></div>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

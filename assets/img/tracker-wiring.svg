@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 690" role="img" aria-label="CrossTracker wiring: GPS shield and MPU-6500 share the Nano 33 IoT I2C bus on A4/A5 with 3.3 V power; microSD on SPI D10 to D13; no buttons (the app controls it over Bluetooth), an LED on D4, and the RPM pickup circuit on D9; powered from a USB power bank." font-family="Inter, system-ui, sans-serif">
+<polyline points="300,505 300,60 780,60 780,130 820,130" fill="none" stroke="#e5484d" stroke-width="2"/>
+<polyline points="320,160 320,665 1050,665 1050,500" fill="none" stroke="#d8dce3" stroke-width="2" stroke-opacity="0.55"/>
+<polyline points="800,160 800,665" fill="none" stroke="#d8dce3" stroke-width="2" stroke-opacity="0.55"/>
+<polyline points="800,160 820,160" fill="none" stroke="#d8dce3" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="800" cy="665" r="4" fill="#d8dce3"/>
+<polyline points="350,190 350,420" fill="none" stroke="#3b82f6" stroke-width="2"/>
+<polyline points="380,220 380,450" fill="none" stroke="#22a06b" stroke-width="2"/>
+<text x="296" y="52" font-size="11" text-anchor="start" font-weight="bold" fill="#e5484d">3.3 V</text>
+<text x="1046" y="681" font-size="11" text-anchor="end" font-weight="bold" fill="#d8dce3" fill-opacity="0.7">GND</text>
+<rect x="440" y="100" width="220" height="490" rx="6" fill="none" stroke="#d8dce3" stroke-width="1.5"/>
+<text x="550.0" y="92" font-size="13" text-anchor="middle" font-weight="bold" fill="#d8dce3">Arduino Nano 33 IoT</text>
+<text x="450" y="134" font-size="12" text-anchor="start" font-weight="normal" fill="#d8dce3">3V3</text>
+<polyline points="440,130 300,130" fill="none" stroke="#e5484d" stroke-width="2"/>
+<circle cx="300" cy="130" r="4" fill="#e5484d"/>
+<text x="450" y="174" font-size="12" text-anchor="start" font-weight="normal" fill="#d8dce3">GND</text>
+<polyline points="440,170 320,170" fill="none" stroke="#d8dce3" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="320" cy="170" r="4" fill="#d8dce3"/>
+<text x="450" y="214" font-size="12" text-anchor="start" font-weight="normal" fill="#d8dce3">A4 / SDA</text>
+<polyline points="440,210 350,210" fill="none" stroke="#3b82f6" stroke-width="2"/>
+<circle cx="350" cy="210" r="4" fill="#3b82f6"/>
+<text x="450" y="254" font-size="12" text-anchor="start" font-weight="normal" fill="#d8dce3">A5 / SCL</text>
+<polyline points="440,250 380,250" fill="none" stroke="#22a06b" stroke-width="2"/>
+<circle cx="380" cy="250" r="4" fill="#22a06b"/>
+<text x="650" y="194" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">D10 (CS)</text>
+<polyline points="660,190 820,190" fill="none" stroke="#e08a00" stroke-width="2"/>
+<text x="650" y="224" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">D11 (MOSI)</text>
+<polyline points="660,220 820,220" fill="none" stroke="#e08a00" stroke-width="2"/>
+<text x="650" y="254" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">D12 (MISO)</text>
+<polyline points="660,250 820,250" fill="none" stroke="#e08a00" stroke-width="2"/>
+<text x="650" y="284" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">D13 (SCK)</text>
+<polyline points="660,280 820,280" fill="none" stroke="#e08a00" stroke-width="2"/>
+<text x="650" y="504" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">D4</text>
+<text x="650" y="564" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">D9 (RPM)</text>
+<text x="550.0" y="330" font-size="12" text-anchor="middle" font-weight="normal" fill="#d8dce3" fill-opacity="0.7">BLE control, live / Wi-Fi logs</text>
+<text x="550.0" y="348" font-size="11" text-anchor="middle" font-weight="normal" fill="#d8dce3" fill-opacity="0.6">(NINA-W102, built in)</text>
+<text x="550.0" y="300" font-size="10" text-anchor="middle" font-weight="normal" fill="#d8dce3" fill-opacity="0.6">onboard LSM6DS3: I2C 0x6A</text>
+<rect x="490" y="612" width="120" height="30" rx="5" fill="none" stroke="#d8dce3" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="550" y="632" font-size="11" text-anchor="middle" font-weight="normal" fill="#d8dce3">USB power bank</text>
+<polyline points="550,590 550,612" fill="none" stroke="#d8dce3" stroke-width="4"/>
+<text x="558" y="605" font-size="10" text-anchor="start" font-weight="normal" fill="#d8dce3" fill-opacity="0.7">micro-USB</text>
+<rect x="80" y="100" width="200" height="150" rx="6" fill="none" stroke="#d8dce3" stroke-width="1.5"/>
+<text x="180.0" y="92" font-size="13" text-anchor="middle" font-weight="bold" fill="#d8dce3">MKR GPS Shield</text>
+<text x="180.0" y="266" font-size="11" text-anchor="middle" font-weight="normal" fill="#d8dce3" fill-opacity="0.7">u-blox SAM-M8Q, I2C 0x42, antenna face up</text>
+<text x="270" y="134" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">VCC (3.3 V)</text>
+<polyline points="280,130 300,130" fill="none" stroke="#e5484d" stroke-width="2"/>
+<circle cx="300" cy="130" r="4" fill="#e5484d"/>
+<text x="270" y="164" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">GND</text>
+<polyline points="280,160 320,160" fill="none" stroke="#d8dce3" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="320" cy="160" r="4" fill="#d8dce3"/>
+<text x="270" y="194" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">SDA (pin 11)</text>
+<polyline points="280,190 350,190" fill="none" stroke="#3b82f6" stroke-width="2"/>
+<circle cx="350" cy="190" r="4" fill="#3b82f6"/>
+<text x="270" y="224" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">SCL (pin 12)</text>
+<polyline points="280,220 380,220" fill="none" stroke="#22a06b" stroke-width="2"/>
+<circle cx="380" cy="220" r="4" fill="#22a06b"/>
+<rect x="80" y="340" width="200" height="185" rx="6" fill="none" stroke="#d8dce3" stroke-width="1.5"/>
+<text x="180.0" y="332" font-size="13" text-anchor="middle" font-weight="bold" fill="#d8dce3">MPU-6500 board</text>
+<text x="180.0" y="541" font-size="11" text-anchor="middle" font-weight="normal" fill="#d8dce3" fill-opacity="0.7">I2C 0x68</text>
+<text x="270" y="364" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">VCC</text>
+<polyline points="280,360 300,360" fill="none" stroke="#e5484d" stroke-width="2"/>
+<circle cx="300" cy="360" r="4" fill="#e5484d"/>
+<text x="270" y="394" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">GND</text>
+<polyline points="280,390 320,390" fill="none" stroke="#d8dce3" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="320" cy="390" r="4" fill="#d8dce3"/>
+<text x="270" y="424" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">SDA</text>
+<polyline points="280,420 350,420" fill="none" stroke="#3b82f6" stroke-width="2"/>
+<circle cx="350" cy="420" r="4" fill="#3b82f6"/>
+<text x="270" y="454" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">SCL</text>
+<polyline points="280,450 380,450" fill="none" stroke="#22a06b" stroke-width="2"/>
+<circle cx="380" cy="450" r="4" fill="#22a06b"/>
+<text x="270" y="484" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">AD0</text>
+<polyline points="280,480 320,480" fill="none" stroke="#d8dce3" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="320" cy="480" r="4" fill="#d8dce3"/>
+<text x="270" y="509" font-size="12" text-anchor="end" font-weight="normal" fill="#d8dce3">NCS</text>
+<polyline points="280,505 300,505" fill="none" stroke="#e5484d" stroke-width="2"/>
+<circle cx="300" cy="505" r="4" fill="#e5484d"/>
+<text x="90" y="485" font-size="10" text-anchor="start" font-weight="normal" fill="#d8dce3" fill-opacity="0.6">AD0 low = 0x68</text>
+<text x="90" y="510" font-size="10" text-anchor="start" font-weight="normal" fill="#d8dce3" fill-opacity="0.6">NCS high = I2C</text>
+<rect x="820" y="100" width="200" height="200" rx="6" fill="none" stroke="#d8dce3" stroke-width="1.5"/>
+<text x="920.0" y="92" font-size="13" text-anchor="middle" font-weight="bold" fill="#d8dce3">microSD breakout</text>
+<text x="920.0" y="316" font-size="11" text-anchor="middle" font-weight="normal" fill="#d8dce3" fill-opacity="0.7">3.3 V logic, FAT32 card</text>
+<text x="830" y="134" font-size="12" text-anchor="start" font-weight="normal" fill="#d8dce3">VCC</text>
+<text x="830" y="164" font-size="12" text-anchor="start" font-weight="normal" fill="#d8dce3">GND</text>
+<text x="830" y="194" font-size="12" text-anchor="start" font-weight="normal" fill="#d8dce3">CS</text>
+<text x="830" y="224" font-size="12" text-anchor="start" font-weight="normal" fill="#d8dce3">MOSI / DI</text>
+<text x="830" y="254" font-size="12" text-anchor="start" font-weight="normal" fill="#d8dce3">MISO / DO</text>
+<text x="830" y="284" font-size="12" text-anchor="start" font-weight="normal" fill="#d8dce3">SCK / CLK</text>
+<circle cx="780" cy="60" r="4" fill="#e5484d"/>
+<polyline points="660,500 870,500" fill="none" stroke="#d8dce3" stroke-width="1.5"/>
+<rect x="870" y="493" width="44" height="14" fill="none" stroke="#d8dce3" stroke-width="1.5"/>
+<text x="892" y="488" font-size="10" text-anchor="middle" font-weight="normal" fill="#d8dce3">330 Ω</text>
+<polyline points="914,500 950,500" fill="none" stroke="#d8dce3" stroke-width="1.5"/>
+<polygon points="950,491 950,509 968,500" fill="none" stroke="#d8dce3" stroke-width="1.5"/>
+<polyline points="968,491 968,509" fill="none" stroke="#d8dce3" stroke-width="1.5"/>
+<polyline points="968,500 1050,500" fill="none" stroke="#d8dce3" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="1050" cy="500" r="4" fill="#d8dce3"/>
+<text x="930" y="524" font-size="11" text-anchor="middle" font-weight="normal" fill="#d8dce3" fill-opacity="0.8">status LED (optional)</text>
+<polyline points="660,560 840,560 840,610 860,610" fill="none" stroke="#a855f7" stroke-width="2"/>
+<rect x="860" y="585" width="160" height="50" rx="6" fill="none" stroke="#d8dce3" stroke-width="1.5"/>
+<text x="940" y="605" font-size="12" text-anchor="middle" font-weight="bold" fill="#d8dce3">RPM pickup circuit</text>
+<text x="940" y="623" font-size="10" text-anchor="middle" font-weight="normal" fill="#d8dce3" fill-opacity="0.7">Q1 pulls D9 low per spark</text>
+<polyline points="940,585 940,572" fill="none" stroke="#e5484d" stroke-width="2"/>
+<text x="940" y="567" font-size="10" text-anchor="middle" font-weight="bold" fill="#e5484d">3.3 V</text>
+<polyline points="1020,625 1050,625" fill="none" stroke="#d8dce3" stroke-width="2" stroke-opacity="0.55"/>
+<circle cx="1050" cy="625" r="4" fill="#d8dce3"/>
+<line x1="1020" y1="597" x2="1090" y2="597" stroke="#a855f7" stroke-width="2"/>
+<line x1="1090" y1="555" x2="1090" y2="655" stroke="#d8dce3" stroke-width="5" stroke-opacity="0.8"/>
+<ellipse cx="1090" cy="591" rx="9" ry="3" fill="none" stroke="#a855f7" stroke-width="1.5"/>
+<ellipse cx="1090" cy="597" rx="9" ry="3" fill="none" stroke="#a855f7" stroke-width="1.5"/>
+<ellipse cx="1090" cy="603" rx="9" ry="3" fill="none" stroke="#a855f7" stroke-width="1.5"/>
+<ellipse cx="1090" cy="609" rx="9" ry="3" fill="none" stroke="#a855f7" stroke-width="1.5"/>
+<text x="1090" y="672" font-size="10" text-anchor="middle" font-weight="normal" fill="#d8dce3" fill-opacity="0.8">plug lead</text>
+<polyline points="80,24 104,24" fill="none" stroke="#e5484d" stroke-width="3"/>
+<text x="110" y="28" font-size="11" text-anchor="start" font-weight="normal" fill="#d8dce3">3.3 V</text>
+<polyline points="172,24 196,24" fill="none" stroke="#d8dce3" stroke-width="3" stroke-opacity="0.55"/>
+<text x="202" y="28" font-size="11" text-anchor="start" font-weight="normal" fill="#d8dce3">GND</text>
+<polyline points="264,24 288,24" fill="none" stroke="#3b82f6" stroke-width="3"/>
+<text x="294" y="28" font-size="11" text-anchor="start" font-weight="normal" fill="#d8dce3">I2C SDA</text>
+<polyline points="356,24 380,24" fill="none" stroke="#22a06b" stroke-width="3"/>
+<text x="386" y="28" font-size="11" text-anchor="start" font-weight="normal" fill="#d8dce3">I2C SCL</text>
+<polyline points="448,24 472,24" fill="none" stroke="#e08a00" stroke-width="3"/>
+<text x="478" y="28" font-size="11" text-anchor="start" font-weight="normal" fill="#d8dce3">SPI</text>
+<polyline points="540,24 564,24" fill="none" stroke="#a855f7" stroke-width="3"/>
+<text x="570" y="28" font-size="11" text-anchor="start" font-weight="normal" fill="#d8dce3">RPM</text>
+<text x="642" y="28" font-size="11" text-anchor="start" font-weight="normal" fill="#d8dce3" fill-opacity="0.7">● = joined</text>
+</svg>

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engine simulator · 30 RaceTech</title>
+  <meta name="description" content="2-stroke MX engine simulator: animated cross-section, jetting, ignition, squish, pipe designer and dyno, 50 to 300 cc.">
+  <meta name="theme-color" content="#1b1e24">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../"><img src="../assets/img/logo.svg" alt=""><span class="wordmark">30 <span>RACETECH</span></span></a>
+      <nav class="nav">
+        <a href="./" class="active">Engine</a>
+        <a href="../suspension/">Suspension</a>
+        <a href="../tracker/">Tracker</a>
+        <a href="../jetting/">Jetting</a>
+      </nav>
+      <details class="header-cta app-menu">
+        <summary class="btn small primary">Open in browser <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></summary>
+        <div class="menu">
+          <a href="../apps/engine/"><i style="background:var(--rear)"></i>Engine simulator</a>
+          <a href="../apps/suspension/"><i style="background:var(--front)"></i>Suspension simulator</a>
+        </div>
+      </details>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid solo">
+        <div>
+          <span class="eyebrow rear">Engine simulator</span>
+          <h1>The 2-stroke, <span class="red">opened up.</span></h1>
+          <p class="lead">A single-cylinder 2-stroke MX engine from 50 to 300 cc, cut open and turning in slow motion. Fresh charge comes up the transfers, the exhaust port opens, and the pipe's pressure wave runs out and back.</p>
+          <div class="btn-row">
+            <a class="btn primary" href="../apps/engine/">Open in browser <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7.5 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+            <a class="btn" href="#tune">What you can tune</a>
+          </div>
+          <div class="hero-meta" style="justify-content:flex-start"><span><i></i>Jetting &amp; ignition</span><span><i></i>Pipe designer</span><span><i></i>Dyno with baseline</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap">
+        <div class="window"><div class="window-bar"><i></i><i></i><i></i><span>30 RaceTech Simulator</span></div><img src="../assets/img/engine-full.jpg" alt="The full engine simulator window: settings on the left, engine view, dyno, carb fuel flow and mixture charts" loading="lazy"></div>
+        <figcaption>KTM 250 SX (2022) at 8500 rpm, full throttle, 120° after TDC: the transfers are open and the returning pipe wave is plugging the exhaust port.</figcaption>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow rear">What it shows</span>
+          <h2>Everything moves the way it should.</h2>
+          <p>Every view is tied to the same engine model, so a change in one place shows up everywhere.</p>
+        </div>
+        <div class="features">
+          <div class="feature"><div class="ico"><svg width="20" height="20" viewBox="0 0 20 20"><rect x="6" y="2" width="8" height="9" rx="1.5" fill="none" stroke="#ff8a1f" stroke-width="1.8"/><circle cx="10" cy="15" r="3" fill="none" stroke="#ff8a1f" stroke-width="1.8"/></svg></div><h3>Engine view</h3><p>The crank turns at ×1/50 to ×1/400 with the pipe waves in step. The fresh charge is coloured by mixture, and you see the flame, detonation, piston heat, reed lift and exhaust valve.</p></div>
+          <div class="feature"><div class="ico"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M2 16 C6 16 7 5 11 5 S15 12 18 9" fill="none" stroke="#ff8a1f" stroke-width="1.8"/><path d="M2 13 C6 13 8 8 11 8 S15 14 18 13" fill="none" stroke="#3da5ff" stroke-width="1.8"/></svg></div><h3>Dyno</h3><p>The full-throttle power and torque curve. <em>Save baseline</em> keeps it as a dashed line, so you can change one part and compare.</p></div>
+          <div class="feature"><div class="ico"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 2 C10 2 4 9 4 12.5 a6 6 0 0 0 12 0 C16 9 10 2 10 2Z" fill="none" stroke="#e0a030" stroke-width="1.8"/></svg></div><h3>Carb fuel flow</h3><p>Fuel rising through the main jet and needle, the pilot circuit with the air screw, and the float bowl refilling. The jet in charge is highlighted.</p></div>
+          <div class="feature"><div class="ico"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M2 12 Q6 9 10 11 T18 10" fill="none" stroke="#5adc78" stroke-width="1.8"/><path d="M2 6h16M2 16h16" stroke="#3a3f4a" stroke-width="1.5"/></svg></div><h3>Mixture across throttle</h3><p>Air/fuel ratio from closed to full throttle at the current rpm, with the carb circuit in charge at each opening.</p></div>
+          <div class="feature"><div class="ico"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="11" r="7" fill="none" stroke="#e8102a" stroke-width="1.8"/><path d="M10 11 L14 7" stroke="#e8102a" stroke-width="1.8"/></svg></div><h3>Readouts and advice</h3><p>EGT, piston temperature, detonation and seizure risk, plug colour, and jetting and build advice in plain words.</p></div>
+          <div class="feature"><div class="ico"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#8a909c" stroke-width="1.8"/><path d="M10 2.5 V10 L15 13" fill="none" stroke="#d8dce3" stroke-width="1.8"/></svg></div><h3>Step through a cycle</h3><p>Pause and step to TDC, spark, the ports and reeds opening and closing, and BDC. The status bar says what happens at each point.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <span class="eyebrow rear">Carb</span>
+            <h2>Watch the fuel.</h2>
+            <p>The carb close-up shows which circuit is feeding the engine at the current throttle: the pilot jet and air screw at a crack of throttle, the needle in the middle, the main jet at the top. Fuel use is shown in litres per hour.</p>
+            <p class="mute">On fuel-injected bikes (KTM TBI) it shows the throttle body and injector instead: the ECU sets the mixture, so there are no jets to change.</p>
+          </div>
+          <figure class="figure"><img src="../assets/img/engine-carb.jpg" alt="Carb fuel-flow close-up: float bowl, main jet, needle, pilot jet and air screw" loading="lazy"></figure>
+        </div>
+        <div class="split flip">
+          <div>
+            <span class="eyebrow rear">Dyno</span>
+            <h2>One change, one curve.</h2>
+            <p>Save a baseline, then change a part: a pipe, the squish, ignition timing, the exhaust valve spring. The new curve is drawn over the old one, and the advice says what moved and why.</p>
+          </div>
+          <figure class="figure"><img src="../assets/img/engine-dyno.jpg" alt="Dyno chart with power and torque curves" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="tune">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow rear">What you can tune</span>
+          <h2>The parts a tuner reaches for.</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Group</th><th>Parts</th></tr></thead>
+            <tbody>
+              <tr><td>Carb &amp; jetting</td><td>main jet, needle clip, pilot jet, air screw, carb size, premix ratio</td></tr>
+              <tr><td>Air &amp; airflow</td><td>air temperature, altitude, filter condition, airbox lid</td></tr>
+              <tr><td>Top end</td><td>piston clearance, ring end gap, base gasket, squish, head dome volume, compression ratio, fuel octane. <em>Keep compression when squish changes</em> re-cuts the dome so the compression ratio stays.</td></tr>
+              <tr><td>Ignition</td><td>standard, soft, aggressive or your own curve (drag the points on the spark-advance chart); timing advance or retard at the stator plate</td></tr>
+              <tr><td>Exhaust</td><td>port height, pipe (stock, low-end, top-end or custom), tuned length, silencer packing, and the pipe designer</td></tr>
+              <tr><td>Exhaust valve</td><td>automatic, locked shut or locked open; opening rpm (spring); blade drop</td></tr>
+              <tr><td>Intake reed</td><td>petal material, thickness, stop height</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap split">
+        <div>
+          <span class="eyebrow rear">Pipe designer</span>
+          <h2>Draw your own expansion chamber.</h2>
+          <p>A true-scale side view of the pipe: header, two diffuser cones, belly, baffle cone and stinger. Drag a joint sideways to change a length, or up and down to change a diameter. The stock pipe stays dashed for comparison.</p>
+          <p class="mute">It shows peak, bottom-end and over-rev power against stock, and checks the design against the usual rules: cone angles, diffuser order, belly-to-header area and stinger size. The main window updates while you drag.</p>
+        </div>
+        <div class="panel-art">
+          <div class="panel-head"><span class="label">Pipe designer</span><span class="mute">stock pipe dashed</span></div>
+          <svg viewBox="0 0 520 180" role="img" aria-label="Expansion chamber sections with a pressure wave">
+            <path d="M10,80 L120,76 L200,58 L280,36 L380,36 L450,72 L510,76 L510,104 L450,108 L380,144 L280,144 L200,122 L120,104 L10,100 Z" fill="#1a1c22" stroke="#5b616e" stroke-width="3"/>
+            <path d="M10,78 L120,72 L200,52 L280,30 L392,30 L455,70 L510,74" fill="none" stroke="#8a909c" stroke-width="1.5" stroke-dasharray="5 4"/>
+            <g font-size="11" font-weight="700" fill="#8a909c" text-anchor="middle" letter-spacing="1">
+              <text x="62" y="130">HEADER</text><text x="160" y="160">DIFFUSER</text><text x="330" y="168">BELLY</text><text x="415" y="160">BAFFLE</text><text x="485" y="130">STINGER</text>
+            </g>
+            <g fill="#ff8a1f"><circle cx="120" cy="76" r="5"/><circle cx="200" cy="58" r="5"/><circle cx="280" cy="36" r="5"/><circle cx="380" cy="36" r="5"/><circle cx="450" cy="72" r="5"/></g>
+            <rect y="40" height="100" width="40" fill="#ff8a1f" opacity="0.25"><animate attributeName="x" values="10;470;10" dur="3s" repeatCount="indefinite"/></rect>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow rear">Bikes</span>
+          <h2>Stock jetting from published tables.</h2>
+          <p>Main, pilot, needle, clip and air screw come from Pro Circuit's published OEM jetting tables for the year shown. Bore, stroke and carb come from the maker's spec page or manual where they could be checked (✓ in the app). Port timing, pipe, clearances and reeds are typical for the class: manuals don't publish them.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Brand</th><th>Models</th></tr></thead>
+            <tbody>
+              <tr><td>KTM</td><td>50 SX, 65 SX, 85 SX, 125 SX (2022 carb / 2024 TBI), 150 SX, 250 SX (2022 carb / 2024 TBI), 300 SX TBI</td></tr>
+              <tr><td>Husqvarna</td><td>TC 50, TC 65, TC 85, TC 125, TC 250</td></tr>
+              <tr><td>GasGas</td><td>MC 50, MC 65, MC 85, MC 125, MC 250</td></tr>
+              <tr><td>Cobra</td><td>CX50 SR, CX65</td></tr>
+              <tr><td>Yamaha</td><td>YZ65, YZ85, YZ125, YZ250</td></tr>
+              <tr><td>Honda</td><td>CR85R, CR125R, CR250R (2007, the last CR 2-strokes)</td></tr>
+              <tr><td>Kawasaki</td><td>KX65, KX85, KX112, KX125, KX250</td></tr>
+              <tr><td>Suzuki</td><td>RM85, RM125, RM250</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Jet numbers mean different things on Keihin, Mikuni and Dell'Orto carbs. The simulator compares your jets with that bike's own stock sizes, so a #178 Keihin main on a YZ250 and a #450 Mikuni main on a KTM 250 SX are both "stock".</p>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap split">
+        <div>
+          <span class="eyebrow rear">The model</span>
+          <h2>Built on tuners' rules of thumb.</h2>
+        </div>
+        <div>
+          <p>Each part follows the rule tuners use: port timing from the crank geometry, the pipe's tuned rpm from Jennings' formula, carb circuits blended by throttle, air density, reed stiffness, thermal growth against clearances, squish and detonation, and spark advance against a stock ignition curve.</p>
+          <p class="note" style="margin-top:0">The model is for teaching, not CFD. Changes move the engine in the direction a tuner would expect, and the numbers are in a realistic range. It is not a dyno sheet for a particular bike.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="cta">
+          <div><h2>Jet it before you ride it.</h2><p>Runs in a desktop browser, about 20 MB on first load. Hold <kbd>Space</kbd> for full throttle.</p></div>
+          <div class="btn-row"><a class="btn primary" href="../apps/engine/">Open the engine simulator</a><a class="btn" href="../suspension/">Suspension simulator</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div><a class="logo" href="../"><img src="../assets/img/logo.svg" alt=""><span class="wordmark">30 <span>RACETECH</span></span></a><p>Free simulators and tools for 2-stroke MX bikes. Teaching and setup tools, not dyno sheets.</p></div>
+        <div><h4>Simulators</h4><ul><li><a href="./">Engine simulator</a></li><li><a href="../suspension/">Suspension simulator</a></li></ul></div>
+        <div><h4>Tools</h4><ul><li><a href="../tracker/">Tracker</a></li><li><a href="../jetting/">Jetting</a></li></ul></div>
+        <div><h4>Open in browser</h4><ul><li><a href="../apps/engine/">Engine app</a></li><li><a href="../apps/suspension/">Suspension app</a></li></ul></div>
+      </div>
+      <div class="foot-bottom"><span>© <span data-year></span> 30 RaceTech</span><span>Check every change on the bike.</span></div>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <!-- 1:1 between CSS pixels and Qt's device-independent pixels on phones and tablets. -->
+    <meta name="viewport" content="width=device-width, height=device-height, user-scalable=0"/>
+    <title>30 RaceTech Simulator</title>
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+    <style>
+      html, body { padding: 0; margin: 0; overflow: hidden; height: 100%; background: #000; }
+      #screen { width: 100%; height: 100%; background: #000; }
+
+      /* Loading screen, shown while the app (about 20 MB) downloads and starts. */
+      #loading {
+        position: fixed; inset: 0; display: flex; flex-direction: column;
+        align-items: center; justify-content: center; gap: 18px;
+        background: #000; color: #fff;
+        font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      }
+      #loading img { width: 132px; height: 132px; }
+      #loading .name { font-size: 34px; font-weight: 800; font-style: italic; letter-spacing: 0.5px; }
+      #loading .name span { color: #e8102a; }
+      #loading .sub { font-size: 13px; color: #8a8f98; margin-top: -12px; }
+      #loading .bar {
+        width: 220px; height: 3px; border-radius: 2px; overflow: hidden; background: #1c1f25; margin-top: 6px;
+      }
+      #loading .bar::before {
+        content: ""; display: block; width: 40%; height: 100%; border-radius: 2px; background: #e8102a;
+        animation: slide 1.1s ease-in-out infinite;
+      }
+      @keyframes slide { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+      #status { font-size: 12px; color: #8a8f98; min-height: 1em; }
+      #status.error { color: #ff5a50; }
+    </style>
+  </head>
+  <body onload="init()">
+    <div id="loading">
+      <img src="logo.svg" alt="30 RaceTech">
+      <div class="name">30 <span>RACETECH</span></div>
+      <div class="sub">2-stroke engine simulator</div>
+      <div class="bar"></div>
+      <div id="status">Loading…</div>
+      <noscript><div style="color:#ff5a50">JavaScript is turned off. Turn it on to run the simulator.</div></noscript>
+    </div>
+    <div id="screen"></div>
+
+    <script type="text/javascript">
+      async function init()
+      {
+          const loading = document.querySelector('#loading');
+          const screen = document.querySelector('#screen');
+          const status = document.querySelector('#status');
+          const showLoading = (on) => {
+              loading.style.display = on ? 'flex' : 'none';
+              screen.style.display = on ? 'none' : 'block';
+          };
+          const fail = (text) => {
+              status.textContent = text;
+              status.classList.add('error');
+              document.querySelector('#loading .bar').style.display = 'none';
+              showLoading(true);
+          };
+
+          try {
+              showLoading(true);
+              await qtLoad({
+                  qt: {
+                      onLoaded: () => showLoading(false),
+                      onExit: exit => fail('The simulator stopped' + (exit.code !== undefined ? ` (code ${exit.code})` : '')
+                                           + (exit.text !== undefined ? `: ${exit.text}` : '.')),
+                      entryFunction: window.RaceTechSimulator_entry,
+                      containerElements: [screen],
+                  }
+              });
+          } catch (e) {
+              console.error(e);
+              fail('Could not start the simulator: ' + e);
+          }
+      }
+    </script>
+    <script src="racetech-simulator.js"></script>
+    <script type="text/javascript" src="qtloader.js"></script>
+  </body>
+</html>
